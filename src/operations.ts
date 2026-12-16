@@ -1,10 +1,6 @@
 /** A source-facing client for NLM drug and literature services. */
 export type QueryValue =
-  | string
-  | number
-  | boolean
-  | readonly string[]
-  | undefined;
+  string | number | boolean | readonly string[] | undefined;
 export type Parameters = Record<string, QueryValue>;
 
 export interface ClientOptions {
